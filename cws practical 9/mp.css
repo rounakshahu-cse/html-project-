@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+<style>
+header {
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    padding-bottom: 10px;
+    padding-top: 3px;
+}
+body {
+    padding-inline: 50px;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(230, 248, 176);
+}
+.blog-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 1%;
+}
+.blog-card {
+    background: var(--card-bg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: white;
+    border: 20px solid var(--accent);
+    border-radius: 20px;
+    box-shadow: 0 10px 10px rgb(54, 50, 50);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.blog-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+div nav a{
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    padding: 8px 30px ;
+    border-radius: 5px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+}
+.blog-card h2 {
+    color: var(--accent);
+    margin: 1rem 1rem 0.5rem 1rem;
+    font-size: 1.2rem;
+}
+.blog-card p {
+    margin: 0 6rem 1rem 1rem;
+}
+footer {
+    background-color:  #4824fd;
+    color: #0c000a;
+    text-align: center;
+    padding: 1rem;
+    position: relative
+    width: 100%;
+
+
+}
+</style>
+</head>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Food Delivery App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+    <header>
+        <h1><b><center>Order Page</center></b></h1>
+        <h2><center>Your Order Summary</center></h2>
+    </header>
+    <section class="order-summary">
+        <article class="order-card">
+            
+            <h2>  Bill </h2>
+<form>
+    <label for="item">Item:</label><br>
+    <input type="text" id="item" name="item" value="veg roll" readonly><br>
+    <label for="price">Price:</label><br>
+    <input type="text" id="price" name="price" value="70" readonly><br>
+    <input type="number" placeholder="Enter your quantity" style="width: 300px; height: 40px; margin-top: 20px;"><br>
+    <div></div>
+    <input type="text" id="address" name="total" placeholder="Enter your address" readonly><br>
+<label for="payment">Choose a mode of payment:</label>
+    <select id="payment" name="payment" ><br>
+        <option value="cash"  >cash on delivery</option>
+        <option value="upi" selected>online payment</option>
+        <option value="card">card payment</option>
+        <br>
+        <input type="submit" name="submit"><br>
+
+    </select>
+</form>
+            
+  
+    <main>  
+        
+   <div><nav><a href="submit.html">proceed</a></nav></div>
+       
+        <div><nav><a href="homepage.html">Back to Homepage</a></nav></div>
+    
+</body>
+</html>
